@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Dex-Net Grasp Database · Tutu Mtetwa</title>
+  <meta content="Dex-Net Grasp Database: a MySQL 8 database and reproducible ETL loading all 76,918 Dex-Net 2.1 robotic grasps with SHA-256 provenance." name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="icon">
+  <link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="apple-touch-icon"> 
+  <link media href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="shortcut icon" type ="image/x-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <main id="main">
+
+    <!-- ======= Portfolio Details ======= -->
+    <div id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-8">
+            <h2 class="portfolio-title">Dex-Net Grasp Database</h2>
+            <div class="portfolio-details-slider swiper">
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/dexnet.jpg" alt="Dex-Net Grasp Database cover: 76,918 robotic grasps in MySQL 8" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/dexerd.jpg" alt="Entity-relationship diagram of the core grasp database tables" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 portfolio-info">
+            <h3>Project Information</h3>
+            <ul>
+              <li><strong>Category</strong>: Database / Data Engineering</li>
+              <li><strong>Name</strong>: Dex-Net Grasp Database</li>
+              <li><strong>Project Date</strong>: December 2026</li>
+              <li><strong>Project Github Repository</strong>: <a href="https://github.com/tutumtetwa/dexnet-grasp-database" target="_blank" rel="noopener">Github</a></li>
+            </ul>
+
+            <div class="project-details-content">
+            <h3 class="section-title">The Project</h3>
+            <p class="description-text">A team database project for CS 430: load our full allocation of the Dex-Net 2.1 robotic grasping dataset from UC Berkeley into MySQL 8, validate it, and produce research exports that match a shared contract exactly. Built with Saron Gebremichael and Eyael Lera.</p>
+            <h3 class="section-title">Results</h3>
+            <ul class="tech-list">
+              <li><strong>Loaded:</strong> 76,918 of 76,918 allocated datapoints across 729 objects, 0 rejected</li>
+              <li><strong>Provenance:</strong> every row records its ingest run, relative file path and SHA-256</li>
+              <li><strong>Reruns:</strong> idempotent. A rerun adds a run record and changes 0 data rows</li>
+              <li><strong>Validation:</strong> all hard checks pass; 6 research exports with headers identical to the contract templates</li>
+            </ul>
+            <h3 class="section-title">What I Owned</h3>
+            <p class="description-text">Database design and import: the 3NF schema and ER diagram, the import pipeline (<code>import_dexnet.py</code>, <code>build_db.py</code>), and tracing any grasp back to its source file and hash.</p>
+            <p class="description-text"><strong>Stack:</strong> MySQL 8, Python, PyMySQL, NumPy, pytest</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div><!-- End Portfolio Details -->
+
+  </main><!-- End #main -->
+
+  <div class="credits">
+    <a href="https://tutumtetwa.com/">Tutu</a>
+  </div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
