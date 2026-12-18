@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Portfolio Details</title>
-  <meta content="" name="description">
+  <title>NoteGrid · Tutu Mtetwa</title>
+  <meta content="NoteGrid: a Flask and SQLite study-notes service that pulls key sentences with TextRank, rebuilt after it failed in production." name="description">
   <meta content="" name="keywords">
 
   <!-- Favicons -->
@@ -67,7 +67,7 @@
             <h3>Project Information</h3>
             <ul>
               <li><strong>Category</strong>: Web App</li>
-              <li><strong>Name</strong>: SmartNotes</li>
+              <li><strong>Name</strong>: NoteGrid</li>
               <li><strong>Project Date</strong>: May, 2025</li>
               <li><strong>Project URL</strong>: <a href="https://notegrid.live/" target="_blank">Website</a></li>
               <li><strong>Project Github Repository</strong>: <a href="https://github.com/tutumtetwa/notegridd" target="_blank">Github</a></li>
@@ -76,22 +76,23 @@
 
             <div class="project-details-content">
 
-            <h3 class="section-title">The Vision: Intelligent Note-Taking</h3>
+            <h3 class="section-title">What It Does</h3>
             <p class="description-text">
-              Leveraging the power of Natural Language Processing, this full-stack application redefines the modern note-taking experience. It moves beyond simple storage to create an intelligent system where users can manage notes enriched with advanced AI capabilities, enhancing both productivity and the efficiency of information retrieval.
+              Paste text or upload a PDF or Word file and NoteGrid pulls out the key sentences, key terms and tone, reads them aloud with text-to-speech, and exports to PDF or TXT.
             </p>
-        
-            <h3 class="section-title">Architecture & Tech Stack</h3>
+
+            <h3 class="section-title">Architecture &amp; Tech Stack</h3>
             <ul class="tech-list">
-              <li><strong>Backend:</strong> Python (Flask)</li>
-              <li><strong>Database:</strong> PostgreSQL</li>
+              <li><strong>Backend:</strong> Python (Flask), served by Gunicorn</li>
+              <li><strong>Database:</strong> SQLite</li>
               <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
-              <li><strong>AI / NLP:</strong> Hugging Face Transformers</li>
+              <li><strong>Summaries:</strong> TextRank (TF-IDF plus PageRank) with scikit-learn</li>
+              <li><strong>Testing:</strong> 23 pytest tests in CI</li>
             </ul>
-        
-            <h3 class="section-title">Core AI Functionality</h3>
+
+            <h3 class="section-title">Rebuilt After It Broke in Production</h3>
             <p class="description-text">
-              The application's core is its advanced NLP engine, built with <strong>Hugging Face Transformers</strong>. An embedding pipeline processes user input to enable powerful features like automatic summarization and semantic search. This allows users to instantly extract key insights from long texts or retrieve contextually relevant notes using simple, natural language queries, transforming a static archive of notes into a dynamic and searchable knowledge base.
+              The first version used a PyTorch summarization model that ran out of memory on a 512 MB server, and running several Gunicorn workers caused startup and session bugs. I replaced the model with TextRank, so summaries now take about 20 ms, and moved state out of a 4 KB cookie into the database with per-browser ownership.
             </p>
         
         </div>
