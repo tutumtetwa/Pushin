@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Campus Lost &amp; Found · Tutu Mtetwa</title>
+  <meta content="Campus Lost &amp; Found: a React, TypeScript and Flask records system for a campus lost and found desk, tested with pytest, Postman, Vitest and Playwright in CI." name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="icon">
+  <link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="apple-touch-icon"> 
+  <link media href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-3znzIzNlQR0D0tZZBcv3ekKFomxHepN_w&usqp=CAU" rel="shortcut icon" type ="image/x-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <main id="main">
+
+    <!-- ======= Portfolio Details ======= -->
+    <div id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-8">
+            <h2 class="portfolio-title">Campus Lost &amp; Found</h2>
+            <div class="portfolio-details-slider swiper">
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/lostfound-landing.jpg" alt="Campus Lost and Found landing page with live desk totals" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/lostfound-records.jpg" alt="Records table with desk totals and filters" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/lostfound-ticket-claimed.jpg" alt="A ticket stamped as claimed" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/lostfound-map.jpg" alt="3D map of the Truman campus with pins on buildings that have open tickets" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 portfolio-info">
+            <h3>Project Information</h3>
+            <ul>
+              <li><strong>Category</strong>: Web App</li>
+              <li><strong>Name</strong>: Campus Lost &amp; Found</li>
+              <li><strong>Project Date</strong>: December 2026</li>
+              <li><strong>Project URL</strong>: <a href="https://campus-lost-found-cs315.vercel.app" target="_blank" rel="noopener">Live demo</a></li>
+              <li><strong>Project Github Repository</strong>: <a href="https://github.com/ocean985/Campus-Lost-and-Found" target="_blank" rel="noopener">Github</a></li>
+            </ul>
+
+            <div class="project-details-content">
+            <h3 class="section-title">The Problem</h3>
+            <p class="description-text">Lost items on campus end up scattered across front desks, group chats and flyers. Campus Lost &amp; Found gives the desk one searchable database: log items as numbered tickets, look them up, update them, mark them claimed when the owner picks them up, and remove old ones. A five-person team project for CS 315 Internet Programming.</p>
+            <h3 class="section-title">Features</h3>
+            <ul class="tech-list">
+              <li><strong>Records:</strong> every ticket with keyword search, filters and sortable columns; desk totals double as filters</li>
+              <li><strong>Full CRUD:</strong> log, edit, mark as claimed and delete, each mapped to a REST endpoint</li>
+              <li><strong>Validation on both sides:</strong> the form explains each mistake, and the API still rejects bad data with a 400</li>
+              <li><strong>3D campus map:</strong> three.js and OpenStreetMap buildings, with a pin on every building that has open tickets</li>
+              <li><strong>Accessible:</strong> works on phones, keyboards and screen readers, checked automatically with axe-core</li>
+            </ul>
+            <h3 class="section-title">What I Owned</h3>
+            <p class="description-text">The React and TypeScript frontend, the Postman/Newman API test collection (31 requests covering every endpoint and error), and the GitHub Actions CI that runs the backend, API, Vitest and Playwright tests on every pull request.</p>
+            <p class="description-text"><strong>Stack:</strong> React 19, TypeScript, Vite, three.js, Flask, SQLite, Playwright, Vercel, Fly.io</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div><!-- End Portfolio Details -->
+
+  </main><!-- End #main -->
+
+  <div class="credits">
+    <a href="https://tutumtetwa.com/">Tutu</a>
+  </div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
