@@ -259,8 +259,12 @@
    */
   on('click', '.resume-tab-btn', function(e) {
     let tabButtons = select('.resume-tab-btn', true)
-    tabButtons.forEach(btn => btn.classList.remove('active'))
+    tabButtons.forEach(btn => {
+      btn.classList.remove('active')
+      btn.setAttribute('aria-pressed', 'false')
+    })
     this.classList.add('active')
+    this.setAttribute('aria-pressed', 'true')
 
     let tabPanels = select('.resume-tab-panel', true)
     tabPanels.forEach(panel => panel.classList.remove('active'))
